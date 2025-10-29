@@ -1,12 +1,35 @@
-# Informe de Configuración del Proyecto Inmobiliaria
+# Guía de Referencia Rápida - Proyecto Inmobiliaria
 
-## Entorno de Desarrollo
+## 🚀 Comandos Frecuentes
 
-### Servidor
-- **Laragon**: Servidor local para desarrollo
-  - Incluye Apache/Nginx
-  - Gestión automática de hosts virtuales
-  - Integración con PHP y MySQL
+### Desarrollo Diario
+```bash
+# Iniciar el servidor de desarrollo
+npm run dev
+
+# Si modificas archivos de estilos o JavaScript
+npm run build
+
+# Limpiar caché de Laravel
+php artisan cache:clear
+php artisan config:clear
+php artisan view:clear
+```
+
+### Base de Datos
+```bash
+# Crear nueva migración
+php artisan make:migration crear_tabla_propiedades
+
+# Ejecutar migraciones pendientes
+php artisan migrate
+
+# Revertir última migración
+php artisan migrate:rollback
+
+# Crear un seeder
+php artisan make:seeder PropiedadesSeeder
+```
 
 ### Base de Datos
 - **MySQL**: Sistema de gestión de base de datos
